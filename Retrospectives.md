@@ -11,3 +11,4 @@ Topics to discuss on the next retrospective:
 - Limit of work in progress
 - Balance between reading and coding
 - Transfer of sbking-aateg projects ownership
+- Some cards were not moved in the project (Pull Request)
