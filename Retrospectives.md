@@ -7,6 +7,7 @@ It is important to leave the event with a list of action items that will be impl
 ---
 
 Topics to discuss on the next retrospective:
+- Review what was DONE and what was NOT DONE
 - Limit of work in progress
 - Balance between reading and coding
 - Transfer of sbking-aateg projects ownership
