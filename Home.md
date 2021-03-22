@@ -4,3 +4,9 @@ Current Sprint goal: Have an initial understanding of the collaborative git flow
 
 Next sprint review: 19/03/2021 17:30 - 18:00
 Next sprint deadline: 19/03/2021 18:00
+
+
+- Next sprint retrospective (~45min): ???
+- Next sprint planning (~1h): ???
+- Next sprint review (~30min): ???
+- Next sprint deadline: 26/03/2021 18:00
