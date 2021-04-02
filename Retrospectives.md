@@ -9,7 +9,8 @@ It is important to leave the event with a list of action items that will be impl
 
 Topics to discuss on the next retrospective:
 
+---
+
 Retrospective 02/04/2021:
-Action itens:
-    Ensure daily happens in a constant manner  (@aateg)
-    Avoid unscheduling Scrum events (@rulojuka)
+- [ ] Ensure daily happens in a constant manner  (@aateg)
+- [ ] Avoid unscheduling Scrum events (@rulojuka)
