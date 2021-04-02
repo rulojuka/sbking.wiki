@@ -6,9 +6,10 @@ It is important to leave the event with a list of action items that will be impl
 
 ---
 
+
 Topics to discuss on the next retrospective:
-- Review what was DONE and what was NOT DONE
-- Limit of work in progress
-- Balance between reading and coding
-- Transfer of sbking-aateg projects ownership
-- Some cards were not moved in the project (Pull Request)
+
+Retrospective 02/04/2021:
+Action itens:
+    Ensure daily happens in a constant manner  (@aateg)
+    Avoid unscheduling Scrum events (@rulojuka)
