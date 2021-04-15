@@ -13,4 +13,4 @@ Topics to discuss on the next retrospective:
 
 Retrospective 02/04/2021:
 - [ ] Ensure daily happens in a constant manner  (@aateg)
-- [ ] Avoid unscheduling Scrum events (@rulojuka)
+- [x] Avoid unscheduling Scrum events (@rulojuka)
